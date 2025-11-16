@@ -1,10 +1,8 @@
-import type { CapacitorConfig } from '@capacitor/core';
-
-const config: CapacitorConfig = {
+const config = {
   appId: 'com.bsm.tdah',
-  appName: 'bsm-tdah-academy',
+  appName: 'BSM TDAH Academy',
   webDir: 'out',
-  bundledWebRuntime: false
+  bundledWebRuntime: false,
 };
 
 export default config;

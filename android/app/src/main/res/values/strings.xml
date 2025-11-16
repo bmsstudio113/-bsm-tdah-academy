@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BSM TDAH Academy</string>
+    <string name="title_activity_main">BSM TDAH Academy</string>
+    <string name="package_name">com.bsm.tdah</string>
+    <string name="custom_url_scheme">com.bsm.tdah</string>
+</resources>

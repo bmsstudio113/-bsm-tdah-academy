@@ -19,7 +19,7 @@ import {
 import { Progress } from '@/components/ui/progress';
 import { Separator } from '@/components/ui/separator';
 import { achievements, weeklyGoals } from '@/lib/data';
-import { DashboardChart } from './dashboard-chart';
+import DashboardChart from '@/app/dashboard-chart';
 
 export default function DashboardPage() {
   return (
@@ -32,6 +32,7 @@ export default function DashboardPage() {
           Bem-vindo de volta! Continue sua jornada de aprendizado.
         </p>
       </div>
+
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         <Card className="lg:col-span-2">
           <CardHeader>
@@ -44,6 +45,7 @@ export default function DashboardPage() {
             <DashboardChart />
           </CardContent>
         </Card>
+
         <Card>
           <CardHeader>
             <CardTitle className="font-headline">Resumo</CardTitle>
@@ -108,6 +110,7 @@ export default function DashboardPage() {
             ))}
           </CardContent>
         </Card>
+
         <Card>
           <CardHeader>
             <CardTitle className="font-headline flex items-center gap-2">
@@ -142,9 +145,7 @@ export default function DashboardPage() {
               </div>
             ))}
             <div className="flex flex-col items-center justify-center gap-2 rounded-lg border-2 border-dashed border-border p-4">
-              <p className="text-sm text-muted-foreground">
-                +15 Conquistas
-              </p>
+              <p className="text-sm text-muted-foreground">+15 Conquistas</p>
               <Button variant="outline" size="sm">
                 Ver todas
               </Button>
