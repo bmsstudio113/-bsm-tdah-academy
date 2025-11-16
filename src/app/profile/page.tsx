@@ -20,8 +20,7 @@ import { Separator } from '@/components/ui/separator';
 import { Switch } from '@/components/ui/switch';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Download, Upload } from 'lucide-react';
-import { Recommendations } from './recommendations';
+import { Download, Upload, WandSparkles } from 'lucide-react';
 
 export default function ProfilePage() {
   const userAvatar = PlaceHolderImages.find((p) => p.id === 'user-avatar-1');
@@ -153,7 +152,23 @@ export default function ProfilePage() {
           </Card>
         </TabsContent>
         <TabsContent value="recommendations">
-            <Recommendations />
+            <Card>
+                <CardHeader>
+                  <CardTitle className="font-headline">Técnicas Personalizadas com IA</CardTitle>
+                  <CardDescription>
+                    Receba sugestões de estudo, organização e foco adaptadas ao seu perfil de aprendizado.
+                  </CardDescription>
+                </CardHeader>
+                <CardContent className="space-y-6">
+                    <div className="flex flex-col items-center justify-center gap-4 rounded-lg border-2 border-dashed border-border p-8 text-center">
+                        <div className="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
+                            <WandSparkles className="h-8 w-8 text-primary" />
+                        </div>
+                        <h2 className="text-xl font-semibold">Recurso em Manutenção</h2>
+                        <p className="text-muted-foreground">As recomendações de IA estão temporariamente indisponíveis.</p>
+                    </div>
+                </CardContent>
+            </Card>
         </TabsContent>
       </Tabs>
     </div>
