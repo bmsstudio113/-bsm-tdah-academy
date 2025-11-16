@@ -16,31 +16,10 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import {
-  ChartContainer,
-  ChartTooltip,
-  ChartTooltipContent,
-} from '@/components/ui/chart';
 import { Progress } from '@/components/ui/progress';
 import { Separator } from '@/components/ui/separator';
-import { Bar, BarChart, CartesianGrid, XAxis } from 'recharts';
 import { achievements, weeklyGoals } from '@/lib/data';
-
-const chartData = [
-  { month: 'Janeiro', progress: 65 },
-  { month: 'Fevereiro', progress: 59 },
-  { month: 'Março', progress: 80 },
-  { month: 'Abril', progress: 81 },
-  { month: 'Maio', progress: 56 },
-  { month: 'Junho', progress: 72 },
-];
-
-const chartConfig = {
-  progress: {
-    label: 'Progresso',
-    color: 'hsl(var(--primary))',
-  },
-};
+import { DashboardChart } from './dashboard-chart';
 
 export default function DashboardPage() {
   return (
@@ -62,27 +41,7 @@ export default function DashboardPage() {
             </CardDescription>
           </CardHeader>
           <CardContent>
-            <ChartContainer config={chartConfig} className="h-64 w-full">
-              <BarChart accessibilityLayer data={chartData}>
-                <CartesianGrid vertical={false} />
-                <XAxis
-                  dataKey="month"
-                  tickLine={false}
-                  tickMargin={10}
-                  axisLine={false}
-                  tickFormatter={(value) => value.slice(0, 3)}
-                />
-                <ChartTooltip
-                  cursor={false}
-                  content={<ChartTooltipContent indicator="dot" />}
-                />
-                <Bar
-                  dataKey="progress"
-                  fill="var(--color-progress)"
-                  radius={4}
-                />
-              </BarChart>
-            </ChartContainer>
+            <DashboardChart />
           </CardContent>
         </Card>
         <Card>

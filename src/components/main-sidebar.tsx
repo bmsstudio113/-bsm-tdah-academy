@@ -9,7 +9,6 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
 } from '@/components/ui/sidebar';
-import { Logo } from '@/components/logo';
 import {
   LayoutDashboard,
   BookOpen,
@@ -19,6 +18,7 @@ import {
   LifeBuoy,
   Settings,
   LogOut,
+  BrainCircuit,
 } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
