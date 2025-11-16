@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-avatar-1",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjMyNTYwOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjMyNTYwOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjMyNTYwOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-4",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjMyNTYwOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "achievement-1",
+      "description": "First steps achievement badge",
+      "imageUrl": "https://images.unsplash.com/photo-1622102686103-dd4ea18f1d0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxicm9uemUlMjBtZWRhbHxlbnwwfHx8fDE3NjMyODY1Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bronze medal"
+    },
+    {
+      "id": "achievement-2",
+      "description": "Module master achievement badge",
+      "imageUrl": "https://images.unsplash.com/photo-1587657959518-0ffebac8c89b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaWx2ZXIlMjBtZWRhbHxlbnwwfHx8fDE3NjMyMjU1Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver medal"
+    },
+    {
+      "id": "achievement-3",
+      "description": "Focus guru achievement badge",
+      "imageUrl": "https://images.unsplash.com/photo-1698369778928-9153537f1c2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxnb2xkJTIwbWVkYWx8ZW58MHx8fHwxNzYzMjI1NTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold medal"
+    },
+    {
+      "id": "achievement-4",
+      "description": "Week streak achievement badge",
+      "imageUrl": "https://images.unsplash.com/photo-1583424974828-ec216c794fd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmliYm9uJTIwYXdhcmR8ZW58MHx8fHwxNzYzMzE0MDkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ribbon award"
+    },
+    {
+      "id": "achievement-5",
+      "description": "Community helper achievement badge",
+      "imageUrl": "https://images.unsplash.com/photo-1614036417651-efe5912149d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0cm9waHl8ZW58MHx8fHwxNzYzMjg5MTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trophy"
+    }
+  ]
 }
